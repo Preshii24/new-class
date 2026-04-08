@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/flex.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/flex.html"
+        },
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/arinvest.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/arinvest.html"
+        },
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/beyond.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/beyond.html"
+        }
+    ]
+}

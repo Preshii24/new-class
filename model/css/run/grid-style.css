@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container{
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "nav main"
+    "nav sidebar"
+    "footer footer";
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto 1fr 1fr auto;
+    height: 100vh;
+    gap: 10px;
+}
+header{
+    grid-area: header;
+    background: orange;
+    padding: 10px;
+    color: white;
+}
+nav{
+       grid-area: nav;
+    background: blue;
+    padding: 10px;
+    color: white; 
+}
+main{
+        grid-area: main;
+    background: indigo;
+    padding: 10px;
+    color: white;
+}
+aside{
+        grid-area: sidebar;
+    background: grey;
+    padding: 10px;
+    color: white;
+}
+footer{
+        grid-area: footer;
+    background: #893535;
+    padding: 10px;
+    color: white;
+}

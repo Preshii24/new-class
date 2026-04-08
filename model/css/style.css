@@ -1,0 +1,83 @@
+.key{
+    color: white;
+    height: 180px;
+    width: 200px;
+    background: purple;
+    padding: 25px;
+    animation:changeBg;
+animation-duration:3s;
+animation-iteration-count:infinite;
+/* animation-fill-mode:forwards; */
+}
+
+
+/* .box{
+    background: purple;
+    padding: 15px;
+    height: 200px;
+    width: 200px;
+    color: white;
+    transition: 3s;
+}
+.box:hover{
+background: blue;
+padding: 20px;
+width: 230px;
+height: 210px;
+} */
+@keyframes changeBg{
+    0%{
+        transform: translateX(0);
+        background: purple;
+        border-radius: 0px;
+        padding: 15px;
+    }
+    25%{
+        background: red;
+        transform: translateX(600px);
+    }
+    50%{
+        /* transform: translateY(200px); */
+        transform: translateX(600px) translateY(400px);
+        background: green;
+        border-radius: 50%;
+        padding: 35px;
+    }
+    75%{
+        background: blue;
+        transform: translateX(-600px) translateY(400px);
+        /* transform: translateX(-600px); */
+    }
+    100%{
+        /* transform: translateX(600px); */
+        transform: translateX(600px) translateY(400px) translateX(-600px) translateY(-400px);
+        background: orange;
+        border-radius: 0px;
+        padding: 15px;
+    }
+}
+
+/* @keyframes slideRight{
+    0%{
+        background: purple;   
+    }
+    15%{
+        background: blue;
+    }
+    45%{
+        background: green;
+    }
+    75%{
+        background: cyan;
+    }
+    100%{
+        background: orange;
+    }
+} */
+
+/* 0 to 25
+25-50 50 will have -value
+50-75
+75-100 75 will have -value
+ transform:translateY(0)
+ y for -value */

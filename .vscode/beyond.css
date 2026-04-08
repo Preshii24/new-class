@@ -1,0 +1,138 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.logo{
+    font-weight: 700;
+margin-bottom: 25px;
+padding-left: 75px;
+    
+}
+.container{
+    width: 100%;
+    height: 100vh;
+   
+} 
+
+.beyond{
+       background-color: #fff;
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.links{
+    gap: 25px;
+    display: flex;
+}
+.links a{
+    text-decoration: none;
+    color: black;
+}
+.links a:hover{
+    color: gray;
+}
+.btn-main{
+     border: none;
+    margin-top: -7px;
+     cursor: pointer;
+      gap: 10px;
+    justify-content: center;
+    padding-right: 25px;
+}
+.demo{
+ border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 8px 15px;
+    border: 1px solid gray;
+    background: transparent;
+    color: black;
+   /* opacity: .4; */
+   border-color: rgb(236, 233, 233);
+   color: grey;
+}
+.get{
+    color: white;
+    background-color: black;
+     padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+}
+.demos{
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 5px 15px;
+transition: 0.3s;
+    border: 1px solid gray;
+    background: transparent;
+    color: black;
+   /* opacity: .4; */
+   border-color: rgb(236, 233, 233);
+   color: grey;
+}
+
+.parentcontainer{
+    display: flex;
+}
+ .leftcontainer{
+    width: 100%;
+    height: 100vh;
+    padding-left: 75px;
+    padding-top: 100px;
+ }
+ .leftcontainer h1{
+    font-size: 50px;
+ }
+.leftcontainer h1 span{
+    color: gray;
+    font-style: italic;
+    font-weight: 700;
+}
+.leftcontainer p{
+    padding-top: 20px;
+    color: gray;
+}
+.start{
+  margin-top: 25px;  
+}
+.rightcontainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.active{
+padding: 20px; 
+ background-color: #f5f6f7;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(17, 69, 59, 0.2);
+   }
+.active img{
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+    object-fit: cover;
+ }  
+ 
+ active.h2{
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+ }
+ .active p{
+    color: #555;
+    font-size: 14px;
+ }
+ .active .fund{
+    background: #f7f3ed;
+ }

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopcart</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">    
+ <script src="../model/tailwind.js"></script>
+</head>
+<body class="bg-white text-gray-900">
+   <div class="bg-green-900 text-white text-sm justify-between px-15 py-0 flex">
+     <!-- <p>+00122355678</p>
+     <div class="flex space-x-1">
+      <p>Get 50% off selected product</p>
+      <p> | </p>
+      <p>Buy now</p>
+     </div>
+     <div class="flex space-x-4">
+      <p>Eng</p>
+      <p>Location</p>
+     </div> -->
+       <span>+001234567890</span>
+      <span>Get 50% OFF on Selected Items | Shop Now</span>
+     <div class="space-x-4">
+      <select>
+      <option value="eng" class="text-gray-700">English</option>
+      <option value="fre" class="text-gray-700">French</option>
+      <option value="spa" class="text-gray-700">Spanish</option>
+      </select>
+
+      <select>
+         <option value="loc" class="text-gray-700">Location</option>
+         <option value="nig" class="text-gray-700">Nigeria</option>
+         <option value="us" class="text-gray-700">USA</option>
+      </select>
+     
+      </div>
+   </div>
+   <nav class="flex text-center gap-25 px-10 py-3 shadow">
+<div class="flex items-center gap-2">
+   <!-- <div class="w-6 h-6 bg-green-900 rounded"></div> -->
+    <h1 class="text-x1 font-bold">🛒 Shopcart</h1>
+</div>
+
+   <div class="hidden md:flex gap-10 text-gray-700 mt-3">
+      <a href="#" class="hover:text-green-700">Categories</a>
+      <a href="#" class="hover:text-green-700">Deals</a>
+      <a href="#"class="hover:text-green-700">What's new</a>
+      <a href="#" class="hover:text-green-700">Delivery</a>
+   </div>
+
+   <div class="relative w-[250px]  border border-none">
+   <input type="text" placeholder="Search Product" class="w-[300px] py-3 px-3 border-gray-300 bg-gray-200 rounded-full">
+<span class="absolute top-[13px] left-[260px] cursor-pointer duration-300"><i class="bi bi-search"></i></span>
+</div> 
+
+<div class="flex py-3 gap-4 justify-flex-end">
+   <a href="#"><i class="bi bi-person"></i>Account</a>
+   <a href="#"><i class="bi bi-cart"></i>Cart</a>
+</div>
+   </nav>
+
+   <section class="bg-orange-100 flex flex-col md:flex-row justify-between items-center py-2 px-2">
+   <!-- w-full grid-cols-2   
+    section-hero pt-32  max-w-7xl mx-auto px-2
+   w-full grid grid-cols-2 gap-4 bg-orange-700 pt-6 rounded-sm -->
+      <div class="px-25">
+      <h2 class="text-3xl md:text-4xl font-bold text-green-900 mb-4"> Grab Up to 50% OFF On <br>Selected Headphone</h2>
+   <button class="bg-green-900 text-white py-2 px-6 rounded-xl shadow hover:bg-red-700 cursor-pointer ">Buy Now</button>
+   </div>
+
+   <img src="../model/download.jfif" alt="Headphones" class="mt-6 md:mt-0 md:w-1/3 bg-orange-100">
+   </section>
+
+   <div class="flex  gap-10 px-13  py-3 mt-8 " >
+      <select class="text-sm pr-4 p-2 rounded-full bg-gray-100">
+      <option value="phone">Headphone</option>
+      </select>
+     <select class="text-sm pr-4 p-2 rounded-full bg-gray-100">
+      <option value="pri">Price</option>
+     </select>
+      <select class="text-sm pr-4 p-2 rounded-full bg-gray-100">
+      <option value="rev">Review</option>
+      <option value="star">⭐⭐</option>
+      </select>
+      <select class="text-sm pr-4 p-2 rounded-full bg-gray-100">
+      <option value="col">Color</option>
+      </select>
+      <select class="text-sm pr-4 p-2 rounded-full bg-gray-100">
+      <option value="mat">Material</option>
+      <option value="">Wires</option>
+      </select>
+      <select class="text-sm pr-4 p-2 rounded-full bg-gray-100">
+      <option value="off">Offer</option>
+      </select>
+      <select class="text-sm pr-4 p-2 rounded-full bg-gray-100">
+      <option value="all">All Filters📃</option>
+         </select>
+      
+   <div class="ml-auto">
+      <select class="text-sm pr-4 p-2 border border-gray-500 rounded-full">
+      <option value="sort">Sort by</option>
+   </select>
+   </div>
+   </div>
+
+<section class="px-6 py-10 ">
+   <h2 class="text-2xl font-bold mb-6">Headphones For You!</h2>
+   <div class="grid gap-6 grid-cols-1 sm:grid-cols md:grid-cols-3 lg:grid-cols-4">
+      <div class=" rounded-x1 px-5 shadow hover:shadow-lg transition">
+         <img src="../model/headphone1.webp" alt="Wireless Earbuds"
+         class=" bg-gray-1000 mx-auto">
+         <!-- <span class="absolute top-10 rounded-full">🖤</span> -->
+      <div class="flex gap-6">
+         <h4 class="font-semibold">Wireless Earbuds, IPX8</h4>
+      <p class="font-bold text-lg ">$89.00</p>
+      </div>
+      <p class="text-sm text-gray-500">Organic Cotton, fairtrade certified</p>
+   <div class="flex items-center gap-2 my-2">⭐⭐⭐⭐⭐
+      <span class="text-gray-500">(121)</span>
+   </div>
+<button class="mb-2 px-3 py-1 cursor-pointer bg-white-900 border border-green-700 rounded-full">Add to Cart</button>
+   </div>
+
+   <div class=" rounded-x1 px-5 shadow hover:shadow-lg transition">
+         <img src="../model/headphone1.webp" alt="Wireless Earbuds"
+         class=" bg-gray-1000 mx-auto">
+         <!-- <span class="absolute top-10 rounded-full"><i class="bi bi-love"></i></span> -->
+      <div class="flex gap-9">
+         <h4 class="font-semibold">Airpods Max</h4>
+      <p class="font-bold text-lg px-1">$129.00</p>
+      </div>
+      <p class="text-sm text-gray-500">Organic Cotton, fairtrade certified</p>
+   <div class="flex items-center gap-2 my-2">⭐⭐⭐⭐⭐
+      <span class="text-gray-500">(121)</span>
+   </div>
+<button class="mb-2 px-3 py-1 cursor-pointer bg-white-900 border border-green-700 rounded-full">Add to Cart</button>
+   </div>
+
+   <div class=" rounded-x1 px-5 shadow hover:shadow-lg transition">
+         <img src="../model/headphone1.webp" alt="Wireless Earbuds"
+         class=" bg-gray-1000 mx-auto">
+         <!-- <span class="absolute top-10 rounded-full"><i class="bi bi-love"></i></span> -->
+        <div class="flex gap-10 ">
+         <h4 class="font-semibold">Earbuds, IPX8</h4>
+      <p class="font-bold text-lg px-1">$80.00</p>
+      </div>
+      <p class="text-sm text-gray-500">Organic Cotton, fairtrade certified</p>
+   <div class="flex items-center gap-2 my-2">⭐⭐⭐⭐⭐
+      <span class="text-gray-500">(121)</span>
+   </div>
+
+<button class="mb-2 px-3 py-1 cursor-pointer bg-green-900 text-white border border-green-700 rounded-full">Add to Cart</button>
+   </div>
+
+   <div class=" rounded-x1 px-5 shadow hover:shadow-lg transition">
+         <img src="../model/headphone1.webp" alt="Wireless Earbuds"
+         class=" bg-gray-1000 mx-auto">
+         <!-- <span class="absolute top-10 rounded-full"><i class="bi bi-love"></i></span> -->
+      <div class="flex gap-7">
+         <h4 class="font-semibold">Black headphones</h4>
+      <p class="font-bold text-lg px-1">$69.00</p>
+      </div>
+      <p class="text-sm text-gray-500">Organic Cotton, fairtrade certified</p>
+   <div class="flex items-center gap-2 my-2">⭐⭐⭐⭐⭐
+      <span class="text-gray-500">(121)</span>
+   </div>
+<button class="mb-2 px-3 py-1 cursor-pointer bg-white-900 border border-green-700 rounded-full">Add to Cart</button>
+   </div>
+   </div>
+
+</section>
+</body>
+</html>

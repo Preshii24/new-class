@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .box{
+            background: blue;
+            padding: 30px;
+            color: white;
+        }
+        @media (max-width:1025px){
+            .box{
+                background: orange;
+                font-size: 50px;
+            }
+        }
+            @media (max-width:425px){
+                .box{
+                    background:purple;
+                }
+            }
+.product-card{
+    width: 550px;
+    margin: 20px auto;
+    display: flex;
+    border:1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: .3rem .9rem 1rem rgba(0, 0, 0, 0.3);
+}
+.product-card .product-image,
+.product-card .product-content{
+    flex: 1;
+}
+.product-image{
+    background: url(./css/img.png);
+    background-size: cover;
+    background-position: center;
+}
+.product-content{
+    padding: 20px 15px;
+}
+    </style>
+    <h1>Media Queries</h1>
+    <p>The @media rule in CSS allows you to manipulate an element's properties based on screen size</p>
+<p>Taake for example, this box below</p>
+<p>We are going to make it purple on the mobile screens, orange on tab screen, and blue on the desktop screen</p>
+<div class="box">
+    <p>This is a box</p>
+</div>
+
+<div class="product-card">
+    <h1>My Perfume Chanel</h1>
+<p>Lorem ipsum dolor sit amet consectetur
+     adipisicing elit. Doloribus earum temporibus quia,
+    dolorem nemo veritatis neque soluta totam nulla, 
+    excepturi numquam dolore necessitatibusalias quasi eos
+ dignissimos qui maiores nobis</p>
+ <p>$300</p>
+ <button>Add to cart</button>
+</div>
+</body>
+</html>

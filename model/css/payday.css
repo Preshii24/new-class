@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.close{
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    justify-content: space-between;
+    background-color: black;
+    padding-left: 75px;
+   /* width: 100%;
+   position: fixed;
+   top: 0;
+   left: 0; */
+}
+.logo h2{
+    color: #fff;
+    font-weight: bold;
+    padding-top: 4px;
+}
+.link{
+    align-items: center;
+    padding-left: 10px;
+    gap: 30px;
+    display: flex;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.link a{
+    text-decoration: none;
+    color: #fff;
+}
+.join{
+  gap: 20px;
+  display: flex;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   padding-right: 75px;
+}
+.join a{
+    text-decoration: none;
+    color: #fff;
+     padding: 12px 15px;
+}
+.join button{
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+.container{
+    display: flex;
+    background-color: black;
+      width: 100%;
+    height: 100vh;
+    color: white;
+}
+.leftcontainer {
+   padding-left: 75px;
+   padding-top: 100px; 
+   width: 80%;
+   height: 100vh;
+}
+.leftcontainer h1{
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    box-shadow: rgba(0,0,0,0.1)
+}
+.leftcontainer p{
+    padding-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+.store{
+    display: flex;
+    gap: 20px;
+    padding-top: 30px;
+    padding-left: 5px;
+}
+.store img{
+    width: 150px;
+    border-radius: 20px;
+}
+.users{
+    padding-top: 80px;
+    display: flex;
+}
+.line{
+  width: 2.0px;
+  height: 70px;
+  background:grey;
+  position: relative;
+  top: 10px;
+  right: 10px;
+  left: 25px;
+  color: transparent;
+}
+.trust{
+    padding-left: 40px;
+    padding-top: 10px;
+}
+.rightcontainer{
+    padding-right: 25px;
+    width: 40%;
+}
+
